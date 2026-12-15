@@ -18,7 +18,7 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.2"
+        "moox/core": "5.3.3"
     },
     "autoload": {
         "psr-4": {
@@ -29,7 +29,7 @@
         "moox": {
             "title": "Moox Components",
             "released": false,
-            "stability": "dev",
+            "stability": "stable",
             "category": "development",
             "used_for": [
                 "we do not know yet"
@@ -44,7 +44,6 @@
                 "Components": "%%PackageName%%",
                 "components": "%%PackageSlug%%",
                 "This is my package components": "%%Description%%",
-                "we do not know yet": "%%UsedFor%%",
                 "we do not know yet": "%%TemplateFor%%"
             },
             "template_remove": [
@@ -62,7 +61,7 @@
     },
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.2"
+        "moox/devtools": "5.3.3"
     },
     "config": {
         "allow-plugins": {
